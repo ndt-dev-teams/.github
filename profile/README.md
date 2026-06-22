@@ -32,8 +32,8 @@
 
 ### 🏆 Các Dự Án Tiêu Biểu
 <p align="center">
-  <a href="https://github.com/ndt-dev-teams/test_code">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ndt-dev-teams&repo=test_code&theme=radical&hide_border=true" alt="Test Code Repo" />
+  <a href="https://github.com/ndt-dev-teams/booking_care_website">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ndt-dev-teams&repo=booking_care_website&theme=radical&hide_border=true" alt="BookingCare website repo" />
   </a>
 </p>
 
